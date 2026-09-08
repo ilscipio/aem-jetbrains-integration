@@ -1,3 +1,5 @@
+![Rating](https://img.shields.io/jetbrains/plugin/r/stars/29404) ![Downloads](https://img.shields.io/jetbrains/plugin/d/29404) ![Version](https://img.shields.io/jetbrains/plugin/v/29404)
+
 ![A screenshot of a JetBrains IDE showing HTL template editing with autocomplete](https://plugins.jetbrains.com/files/29404/screenshot_b97e32f4-0784-488c-9d6b-751a5fef0bd8)
 
 # AEM Integration
